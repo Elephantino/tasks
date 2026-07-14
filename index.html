@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tasks</title>
+</head>
+
+<style>
+
+</style>
+
+<body>
+
+    <div class="tasks">
+
+        <h1>таски</h1>
+
+
+        <div class="1">
+            <pre><code>
+<b>Задача 1</b>: Четное или нечетное
+        
+Создай функцию, которая принимает целое число в качестве 
+аргумента и возвращает "Even" для четных чисел или 
+"Odd" для нечетных.
+
+
+
+function evenOrOdd(number) {
+  
+}
+
+
+console.log(evenOrOdd(2));  // "Even"
+console.log(evenOrOdd(7));  // "Odd"
+console.log(evenOrOdd(-1)); // "Odd"
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 2</b>: Инвертирование значений
+
+Дан массив чисел. Верни массив, где каждое число 
+заменено на противоположное по знаку.
+
+
+
+function invert(array) {
+
+}
+
+console.log(invert([1, 2, 3, 4, 5]));   // [-1, -2, -3, -4, -5]
+console.log(invert([1, -2, 3, -4, 5]));  // [-1, 2, -3, 4, -5]
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+
+            <pre><code>
+<b>Задача 3</b>: Возвращение строк
+
+Создай функцию, которая возвращает строку приветствия, использующую аргумент name. 
+Строка должна выглядеть так: "Hello, <b>name</b> how are you doing today?".
+
+ 
+
+function greet(name){
+
+}
+
+console.log(greet("Ryan")); // "Hello, Ryan how are you doing today?"
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 4</b>: Удаление пробелов
+
+Удали все пробелы из заданной строки и верни результат.
+
+
+function noSpace(x) {
+
+}
+
+console.log(noSpace('8 j 8   mBliB8g  imjB8B8  ')); // '8j8mBliB8gimjB8B8'
+</code></pre>
+            <hr>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 5</b>: Фильтрация строк из списка
+
+Создай функцию, которая принимает массив неотрицательных целых 
+чисел и строк и возвращает новый массив с отфильтрованными 
+строками (остаются только числа).
+
+
+function filterList(l) {
+
+}
+
+console.log(filterList([1, 2, 'a', 'b']));     // [1, 2]
+console.log(filterList([1, 'a', 'b', 0, 15])); // [1, 0, 15]
+</code></pre>
+            <hr>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 6</b>: Наивысшее и наинизшее число
+
+Дана строка чисел, разделенных пробелами. 
+Найди максимальное и минимальное число и верни их в виде строки, 
+где они разделены пробелом. Первым должно идти максимальное.
+
+
+function highAndLow(numbers){
+
+}
+
+console.log(highAndLow("1 2 3 4 5"));  // "5 1"
+console.log(highAndLow("1 2 -3 4 5")); // "5 -3"
+</code></pre>
+            <hr>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 7</b>: Подсчет гласных
+
+Верни количество гласных букв (a, e, i, o, u) в заданной строке.
+Входные строки будут состоять только из строчных букв и пробелов.
+
+
+
+function getCount(str) {
+
+}
+
+console.log(getCount("abracadabra")); // 5
+console.log(getCount("my敞py"));      // 0
+</code></pre>
+            <hr>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 8</b>: Квадрат каждой цифры
+
+Возведи в квадрат каждую цифру числа и соедини их обратно.
+
+Например, если на вход подано 9119, 
+на выходе должно быть 811181, 
+так как \(9^2 = 81\), а \(1^2 = 1\). 
+Функция принимает и возвращает число.
+
+
+function squareDigits(num){
+
+}
+
+console.log(squareDigits(9119)); // 811181
+console.log(squareDigits(3212)); // 9414
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 9</b>: Создание номера телефона
+
+Напиши функцию, которая принимает массив из 10 целых чисел (от 0 до 9)
+и возвращает строку из этих чисел 
+в формате телефона: "(123) 456-7890".
+
+
+
+function createPhoneNumber(numbers){
+
+}
+
+console.log(createPhoneNumber([1, 2, 3, 4, 5, 6, 7, 8, 9, 0])); // "(123) 456-7890"
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 10</b>: Найти уникальное число
+
+Дан массив, в котором все числа равны, кроме одного.
+Найди это уникальное число. 
+Массив гарантированно содержит не менее 3 элементов.
+
+
+function findUniq(arr) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(findUniq([ 1, 1, 1, 2, 1, 1 ])); // 2
+console.log(findUniq([ 0, 0, 0.55, 0, 0 ])); // 0.55
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 11</b>: Остановите жужжание моих слов (Spin Words)
+
+Напиши функцию, которая принимает строку из одного или нескольких слов
+и возвращает ту же строку, но перевернет все слова,
+состоящие из 5 или более букв. Разделителями служат только пробелы.
+
+
+function spinWords(string){
+  // Твой код здесь
+}
+
+// Проверки
+console.log(spinWords("Hey fellow warriors")); // "Hey wollef sroirraw" 
+console.log(spinWords("This is a test"));        // "This is a test"
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 12</b>: Сложение цифрового корня (Digital Root)
+
+Цифровой корень — это рекурсивная сумма всех цифр числа.
+Складывай цифры числа, пока не получится однозначное число.
+Например: 16 -> 1 + 6 = 7. А 942 -> 9 + 4 + 2 = 15 -> 1 + 5 = 6.
+
+
+
+function digitalRoot(n) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(digitalRoot(16));  // 7
+console.log(digitalRoot(942)); // 6
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 13</b>: Перемещение нулей в конец
+
+Напиши алгоритм, который берет массив и перемещает все нули в конец, 
+сохраняя порядок остальных элементов.
+
+
+
+function moveZeros(arr) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(moveZeros([false, 1, 0, 1, 2, 0, 1, 3, "a"])); // [false, 1, 1, 2, 1, 3, "a", 0, 0]
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 14</b>: Генератор хэштегов
+
+Маркетинговая команда нуждается в генераторе хэштегов. Вот правила:
+
+- Результат должен начинаться с символа #.
+- Все слова должны начинаться с прописной (большой) буквы.
+- Если результат длиннее 140 символов или входная строка пустая 
+(или состоит только из пробелов), 
+функция должна вернуть false.
+
+function generateHashtag(str) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(generateHashtag(" Hello there thanks for trying my Kata ")); // "#HelloThereThanksForTryingMyKata"
+console.log(generateHashtag("    "));                                  // false
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 15</b>: Функция Мемоизации (Кэширование)
+
+Напиши функцию высшего порядка memoize(fn).
+Она должна принимать другую функцию в качестве аргумента и
+возвращать её кэшированную версию.
+Если функция вызывается с теми же аргументами повторно, результат
+должен браться из памяти, а не вычисляться заново.
+Для простоты считаем, что функция принимает один аргумент.
+
+
+
+function memoize(fn) {
+  // Твой код здесь
+}
+
+// Проверка работы кэша:
+const expensiveFunc = (x) => {
+  console.log('Вычисляю...');
+  return x * 2;
+};
+
+const memoized = memoize(expensiveFunc);
+console.log(memoized(5)); // Выведет: "Вычисляю..." затем 10
+console.log(memoized(5)); // Выведет сразу 10 (без надписи "Вычисляю...")
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 16</b>: Слияние интервалов (Merge Intervals)
+
+На вход подается массив интервалов (каждый интервал — это массив из двух чисел [start, end]).
+Напиши функцию, которая объединяет все перекрывающиеся интервалы и возвращает новый массив.
+
+
+function mergeIntervals(intervals) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(mergeIntervals([[1, 3], [2, 6], [8, 10], [15, 18]])); 
+// [[1, 6], [8, 10], [15, 18]] (так как [1,3] и [2,6] перекрываются)
+
+console.log(mergeIntervals([[1, 4], [4, 5]])); 
+// [[1, 5]]
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 17</b>: Произведение элементов массива кроме себя (Product of Array Except Self)
+
+Дан массив чисел. Верни новый массив, где каждый
+элемент равен произведению всех чисел исходного массива,
+кроме числа, стоящего на текущей позиции.
+Ограничение: нельзя использовать деление.
+
+
+function productExceptSelf(nums) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(productExceptSelf([1, 2, 3, 4])); 
+// [24, 12, 8, 6] -> (2*3*4, 1*3*4, 1*2*4, 1*2*3)
+
+console.log(productExceptSelf([-1, 1, 0, -3, 3])); 
+// [0, 0, 9, 0, 0]
+</code></pre>
+            <hr>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 18</b>: Группировка анаграмм (Group Anagrams)
+
+Дан массив строк. Сгруппируй анаграммы вместе (слова, состоящие из
+одних и тех же букв, но в разном порядке).
+Порядок групп и слов внутри групп значения не имеет.
+
+
+function groupAnagrams(strs) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(groupAnagrams(["eat", "tea", "tan", "ate", "nat", "bat"]));
+// [["eat","tea","ate"], ["tan","nat"], ["bat"]]
+</code></pre>
+            <hr>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 19</b>: Сортировка «Странный порядок» (Odd-Even Sort)
+
+Напиши алгоритм, который сортирует массив чисел так, чтобы все нечетные 
+числа остались на своих исходных позициях (индексах), 
+но при этом отсортировались между собой по возрастанию. 
+Все четные числа должны
+остаться на своих местах нетронутыми.
+
+
+function sortArray(array) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(sortArray([7, 1]));        // [1, 7]
+console.log(sortArray([5, 8, 6, 3, 4]));  // [3, 8, 6, 5, 4] (8, 6, 4 на месте, а 5 и 3 поменялись)
+console.log(sortArray([9, 8, 7, 6, 5, 4, 3, 2, 1, 0])); // [1, 8, 3, 6, 5, 4, 7, 2, 9, 0]
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 20</b>: Длина самой длинной подстроки (Longest Substring Without Repeating Characters)
+
+Напиши функцию, которая принимает строку и находит длину самой длинной подстроки без повторяющихся
+символов. Это классическая задача на метод «скользящего окна» (sliding window)
+для работы с массивоподобными структурами.
+
+
+function lengthOfLongestSubstring(s) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(lengthOfLongestSubstring("abcabcbb")); // 3 (подстрока "abc")
+console.log(lengthOfLongestSubstring("bbbbb"));    // 1 (подстрока "b")
+console.log(lengthOfLongexSubstring("pwwkew"));   // 3 (подстрока "wke")
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 21</b>: Сжатие массива в диапазоны (Summary Ranges)
+
+Дан отсортированный массив уникальных целых чисел. 
+Верни наименьший список диапазонов, которые покрывают
+все числа в массиве строго по порядку.
+
+- Если число идет одно и не имеет продолжения, запиши его строкой "X".
+- Если идет последовательность, запиши как "X->Y".
+
+
+function summaryRanges(nums) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(summaryRanges([0, 1, 2, 4, 5, 7])); 
+// ["0->2", "4->5", "7"]
+
+console.log(summaryRanges([0, 2, 3, 4, 6, 8, 9])); 
+// ["0", "2->4", "6", "8->9"]                
+</code></pre>
+            <hr>
+        </div>
+
+
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 22</b>: Поиск пересечения множества массивов (Intersection of Multiple Arrays)
+Тема: Set, Оптимизация поиска.
+Условие: Напиши функцию, которая принимает массив, состоящий из других массивов чисел. 
+Функция должна вернуть массив, содержащий только те числа, которые есть 
+абсолютно в каждом из подмассивов. Результат не должен содержать дубликатов.
+
+
+function getIntersection(arrays) {
+  // Твой код здесь
+}
+
+console.log(getIntersection([[1, 2, 3], [101, 2, 1, 10], [2, 1]])); // [1, 2]
+console.log(getIntersection([[1, 5], [5, 6], [7, 5]]));             // [5]
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 23</b>: Частотный анализ с сохранением порядка (Frequency Sort via Map)
+
+Дан массив чисел. Отсортируй его по убыванию частоты
+встречаемости элементов. Если два числа встречаются одинаковое количество
+раз, то первым должно идти то число, которое появилось в исходном массиве
+раньше. Используй Map для эффективного подсчета.
+
+
+function frequencySort(arr) {
+  // Твой код здесь
+}
+
+console.log(frequencySort([2, 3, 5, 3, 7, 9, 5, 3, 7])); 
+// [3, 3, 3, 5, 5, 7, 7, 2, 9] (3 встретилось 3 раза; 5 и 7 по 2 раза, но 5 было раньше)
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 24</b>: Проверка на подмножество (Is Subset?)
+
+Тема: Set, Быстрый поиск за O(1).
+
+Напиши функцию, которая проверяет, являются ли абсолютно все
+элементы второго массива sub частью первого массива super. 
+Ограничение по скорости: алгоритм должен работать быстрее, 
+чем вложенные циклы (indexOf / includes), с помощью структуры Set.
+
+function isSubset(superArray, subArray) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(isSubset([1, 2, 3, 4, 5], [2, 4]));    // true
+console.log(isSubset([1, 2, 3, 4, 5], [2, 4, 7])); // false
+
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 25</b>: Глубокая очистка объекта (Deep Omit Undefined)
+
+Тема: Object, Рекурсия.
+
+Напиши функцию, которая рекурсивно обходит объект и удаляет из
+него все свойства, значения которых равны undefined или null. Если свойство
+содержит вложенный объект, его тоже нужно очистить. Если вложенный объект
+остался пустым — удали его.
+
+
+function deepClean(obj) {
+  // Твой код здесь
+}
+
+// Проверки
+const user = { 
+    name: "Ivan", 
+    age: undefined, 
+    info: { 
+        status: "active", 
+        salary: null, 
+        tags: {} 
+    } 
+};
+
+console.log(deepClean(user)); 
+// { name: "Ivan", info: { status: "active" } }
+
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 26</b>: Трансформация массива объектов в инвертированный индекс (Inverted Index)
+
+Тема: Object, Агрегация массивов.
+
+На вход подается массив объектов книг. Создай функцию, которая
+собирает «инвертированный индекс»: объект, где ключами являются жанры, а
+значениями — массивы с именами авторов (без дубликатов), которые пишут в
+этом жанре.
+
+
+function buildGenreIndex(books) {
+  // Твой код здесь
+}
+
+// Проверки
+const booksList = [
+  { title: "Book A", author: "King", genres: ["Horror", "Sci-Fi"] },
+  { title: "Book B", author: "Asimov", genres: ["Sci-Fi"] },
+  { title: "Book C", author: "King", genres: ["Horror"] }
+];
+console.log(buildGenreIndex(booksList));
+// { "Horror": ["King"], "Sci-Fi": ["King", "Asimov"] }
+
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 27</b>: Из плоского массива в дерево (Array to Tree)
+
+Тема: Object ссылки, Работа с иерархией.
+
+Дан плоский массив объектов, представляющих структуру папок. 
+У каждого элемента есть уникальный id и parentId (у корневых элементов
+parentId: null). Напиши функцию, которая преобразует этот массив в одно
+вложенное дерево объектов.
+
+function arrayToTree(arr) {
+  // Твой код здесь
+}
+
+// Проверки
+const flatNodes = [
+  { id: 1, parentId: null, name: "Root" },
+  { id: 2, parentId: 1, name: "Folder A" },
+  { id: 3, parentId: 1, name: "Folder B" },
+  { id: 4, parentId: 2, name: "File.txt" }
+];
+console.log(JSON.stringify(arrayToTree(flatNodes), null, 2));
+// Ожидается объект Root, внутри которого массив children с Folder A и Folder B, и т.д.
+
+</code></pre>
+            <hr>
+        </div>
+
+        <div class="">
+            <pre><code>
+<b>Задача 28</b>: Максимальная сумма подмассива (Maximum Subarray Sum / Алгоритм Кадана)
+
+Тема: Массивы, Сложность O(n).
+
+Напиши функцию, которая находит непрерывный подмассив в массиве
+чисел (содержащем хотя бы одно число) с наибольшей суммой элементов, и
+возвращает эту сумму.
+
+
+function maxSubArray(nums) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(maxSubArray([-2, 1, -3, 4, -1, 2, 1, -5, 4])); // 6 (для подмассива [4, -1, 2, 1])
+console.log(maxSubArray([5, 4, -1, 7, 8]));                // 23
+
+</code></pre>
+            <hr>
+        </div>
+
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 29</b>: Поиск пары с заданной суммой (Two Sum)
+
+Тема: Map или Set для оптимизации скорости.
+
+Дан массив целых чисел и число-цель target. Найди в массиве два
+числа, сумма которых равна target, и верни их индексы. Предполагается, что
+решение всегда одно. Нельзя использовать вложенные циклы (решение должно
+быть за O(n)).
+
+function twoSum(nums, target) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(twoSum([2, 7, 11, 15], 9));  // [0, 1] (так как 2 + 7 = 9)
+console.log(twoSum([3, 2, 4], 6));       // [1, 2]
+
+</code></pre>
+            <hr>
+        </div>
+
+
+
+
+
+
+
+
+        <h3>фундаментальные методы (map, filter, reduce, Object.keys, includes)</h3>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 30</b>: Фильтрация по возрасту
+
+Дан массив объектов (пользователи). 
+Верни новый массив, содержащий только тех пользователей, 
+чей возраст (age) равен 18 годам или старше.
+
+
+function filterAdults(users) {
+  // Твой код здесь
+}
+
+
+const usersList = [
+  { name: "Ivan", age: 16 },
+  { name: "Anna", age: 22 },
+  { name: "Oleg", age: 18 }
+];
+console.log(filterAdults(usersList)); 
+// [ { name: "Anna", age: 22 }, { name: "Oleg", age: 18 } ]
+</code>
+</pre>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 31</b>: Трансформация в массив строк
+
+Тема: Перебор массива объектов, метод map.
+
+Дан массив объектов (студенты). 
+Каждому студенту соответствует имя (name) и фамилия (lastName). 
+Верни массив полных имен в формате "Имя Фамилия".
+
+
+function getFullNames(students) {
+  // Твой код здесь
+}
+
+
+const studentsList = [
+  { name: "John", lastName: "Doe" },
+  { name: "Jane", lastName: "Smith" }
+];
+console.log(getFullNames(studentsList)); 
+// ["John Doe", "Jane Smith"]
+</code>
+</pre>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 32</b>: Подсчет общей суммы
+
+Тема: Перебор массива объектов, метод reduce.
+
+Дан массив объектов (корзина покупок), где у каждого товара есть цена (price). 
+Посчитай и верни общую стоимость всех товаров.
+
+
+function getTotalPrice(cart) {
+  // Твой код здесь
+}
+
+
+const items = [
+  { product: "Phone", price: 500 },
+  { product: "Case", price: 20 },
+  { product: "Glass", price: 10 }
+];
+console.log(getTotalPrice(items)); // 530
+
+</code>
+</pre>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 33</b>: Превращение двух массивов в объект
+
+Тема: Создание динамических ключей в объекте.
+
+На вход подаются два массива одинаковой длины: массив ключей keys и 
+массив значений values. Создай и верни объект, объединив эти данные.
+
+
+
+function createObject(keys, values) {
+  // Твой код здесь
+}
+
+// Проверки
+console.log(createObject(["name", "role"], ["Alice", "Admin"]));
+// { name: "Alice", role: "Admin" }
+</code>
+</pre>
+        </div>
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 34</b>: Список ключей объекта
+
+Тема: Методы объектов (Object.keys или Object.entries).
+
+Напиши функцию, которая принимает объект и возвращает массив строк, 
+содержащий только те ключи, значения которых являются строками.
+
+
+
+function getStringKeys(obj) {
+  // Твой код здесь
+}
+
+
+const data = { id: 101, name: "Laptop", available: true, brand: "Apple" };
+console.log(getStringKeys(data)); // ["name", "brand"]
+</code>
+</pre>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 35</b>: Поиск самого длинного слова
+
+Тема: Строки, методы split и перебор массива.
+
+Дана строка (предложение). Найди и верни самое длинное слово в этой строке. 
+Если таких слов несколько, верни первое из них.
+
+
+function findLongestWord(sentence) {
+  // Твой код здесь
+}
+
+
+console.log(findLongestWord("JavaScript is an awesome language")); // "JavaScript"
+console.log(findLongestWord("Learn code daily"));                 // "Learn"
+</code>
+</pre>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 36</b>: Аббревиатура имени
+
+Тема: Строки, методы split, map, join.
+
+Напиши функцию, которая принимает имя и фамилию, разделенные пробелом, 
+и возвращает инициалы заглавными буквами через точку.
+
+
+function abbrevName(name) {
+  // Твой код здесь
+}
+
+
+console.log(abbrevName("sam harris"));   // "S.H"
+console.log(abbrevName("Patrick Feeney")); // "P.F"
+</code>
+</pre>
+        </div>
+
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 37</b>: Парсер URL-запроса (Query String Parser)
+
+Тема: Строки, Массивы, Объекты.
+
+На вход подается строка URL-параметров (строка после знака ?). 
+Напиши функцию, которая превращает её в объект. Если один и 
+тот же ключ встречается несколько раз, его значения должны 
+объединиться в массив. Все значения должны быть декодированы 
+(пробелы вместо %20 и т.д.).
+
+
+
+function parseQueryString(queryString) {
+  // Твой код здесь
+}
+
+
+console.log(parseQueryString("user=ivan&age=25&hobby=coding&hobby=sports"));
+// { user: "ivan", age: "25", hobby: ["coding", "sports"] }
+
+console.log(parseQueryString("search=javascript%20books&page=1"));
+// { search: "javascript books", page: "1" }
+</code></pre>
+            <hr>
+        </div>
+
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 38</b>: Подсчет символов в строке с группировкой (Character Frequency Object)
+
+Тема: Строки, Объекты, Сортировка.
+
+Напиши функцию, которая принимает строку и возвращает объект. 
+Ключами объекта должны быть символы, а значениями — массивы индексов, 
+на которых эти символы стоят в строке. Пробелы игнорируй.
+
+
+
+javascriptfunction mapCharacterIndices(str) {
+  // Твой код здесь
+}
+
+
+console.log(mapCharacterIndices("hello world"));
+// {
+//   h:,
+//   e:,
+//   l:,
+//   o:,
+//   w:,
+//   r:,
+//   d: [10]
+// }
+
+</code></pre>
+            <hr>
+        </div>
+
+
+
+
+
+        <div class="">
+            <pre><code>
+                
+<b>Задача 39</b>: Глубокий поиск по массиву объектов (Deep Find by Key)
+
+Тема: Массивы объектов, Рекурсивный перебор.
+
+Дан массив объектов со сложной, древовидной структурой 
+(у каждого объекта может быть свойство children, содержащее 
+такой же массив объектов). Напиши функцию, которая ищет объект 
+по его id на любом уровне вложенности. Если объект найден, 
+верни его, если нет — null.
+
+
+
+function findNodeById(data, targetId) {
+  // Твой код здесь
+}
+
+// Проверки
+const catalog = [
+  { id: "1", name: "Electronics", children: [
+      { id: "1-1", name: "Laptops", children: [] },
+      { id: "1-2", name: "Phones", children: [
+          { id: "1-2-1", name: "iPhone", children: [] }
+      ]}
+  ]},
+  { id: "2", name: "Books", children: [] }
+];
+
+console.log(findNodeById(catalog, "1-2-1")); // { id: "1-2-1", name: "iPhone", children: [] }
+console.log(findNodeById(catalog, "999"));   // null
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 40</b>: Группировка и вычисление среднего (Group and Aggregate)
+
+Тема: Перебор массивов, Объекты, Агрегация данных.
+
+Дан массив объектов, представляющих сотрудников и их департаменты. 
+Напиши функцию, которая сгруппирует сотрудников по департаментам и 
+для каждого департамента посчитает среднюю зарплату, а также 
+соберет список имен сотрудников.
+
+
+function aggregateDepartments(employees) {
+  // Твой код здесь
+}
+
+
+const staff = [
+  { name: "Alice", dept: "IT", salary: 100 },
+  { name: "Bob", dept: "HR", salary: 80 },
+  { name: "Charlie", dept: "IT", salary: 120 },
+  { name: "David", dept: "HR", salary: 90 }
+];
+
+console.log(aggregateDepartments(staff));
+// {
+//   IT: { averageSalary: 110, employees: ["Alice", "Charlie"] },
+//   HR: { averageSalary: 85, employees: ["Bob", "David"] }
+// }
+
+</code></pre>
+            <hr>
+        </div>
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 41</b>: Преобразование регистров строк в объекте (CamelCase / SnakeCase Converter)
+
+Тема: Строки, Массивы методов (split, map, join), Объекты.
+
+Напиши функцию, которая принимает объект, ключи которого написаны в стиле 
+snake_case (через нижнее подчеркивание), и возвращает новый объект, где все 
+ключи переведены в стиль camelCase (горбатый регистр). 
+Значения ключей должны остаться прежними.
+
+
+
+function keysToCamelCase(obj) {
+  // Твой код здесь
+}
+
+
+const badUser = {
+  first_name: "John",
+  is_admin_user: true,
+  account_details: { total_balance: 500 } // *Бонус: попробуй сделать рекурсивно для вложенных объектов!
+};
+
+console.log(keysToCamelCase(badUser));
+// { firstName: "John", isAdminUser: true, accountDetails: { ... } }
+</code></pre>
+            <hr>
+        </div>
+
+
+
+
+
+        <div class="">
+            <pre><code>
+<b>Задача 42</b>: Валидатор и группировщик логов (Log Analyzer)
+
+Тема: Строки, Перебор массивов, Фильтрация.
+
+На вход подается массив строк, где каждая строка — это запись лога в 
+формате "[LEVEL] - MESSAGE". Уровни бывают INFO, WARNING, ERROR. 
+Напиши функцию, которая перебирает эти строки, фильтрует только уровни 
+WARNING и ERROR, и возвращает объект с массивами сообщений 
+(уже без префикса уровня).
+
+
+function analyzeLogs(logs) {
+  // Твой код здесь
+}
+
+// Проверки
+const appLogs = [
+  "[INFO] - App started successfully",
+  "[WARNING] - Low memory detected",
+  "[INFO] - User logged in",
+  "[ERROR] - Connection timeout failed",
+  "[WARNING] - High CPU usage"
+];
+
+console.log(analyzeLogs(appLogs));
+// {
+//   WARNING: ["Low memory detected", "High CPU usage"],
+//   ERROR: ["Connection timeout failed"]
+// }
+</code></pre>
+            <hr>
+        </div>
+
+
+
+    
+
+    </div>
+
+
+</body>
+
+</html>
